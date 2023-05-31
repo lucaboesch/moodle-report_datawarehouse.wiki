@@ -3,7 +3,7 @@ Documentation:
 1. [Wiki Home](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki)
 
 1. [Installation](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Installation)  
-	Installation instructions for various environments
+	Installation instructions
 
 1. [Queries for the Moodle side](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Queries)  
 	Queries available to be run in the Moodle part of the system
