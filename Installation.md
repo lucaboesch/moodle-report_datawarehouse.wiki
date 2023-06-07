@@ -25,6 +25,10 @@ In _Site administration > Advanced features_, make sure ”Enable web services�
 
 ![Site administration > Reports](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/advanced_features_site_administration_page.png)
 
-Under _Site administration > Server > Manage protocols_, enable ”REST protocol”.
+Under _Site administration > Server > Web services > Manage protocols_, enable ”REST protocol”.
+
+![Site administration > Reports](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/manage_protocols_site_administration_page.png)
+
+Under _Site administration > Server > Web services > External services_, there is a ”Report data warehouse functionalities” available. Click on "Edit".
 
 ![Site administration > Reports](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/manage_protocols_site_administration_page.png)
