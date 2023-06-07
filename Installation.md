@@ -22,3 +22,5 @@ After successful installation under _Site administration > Reports_ there is an 
 If you want to allow a user to access the files the data warehouse report generates, activate web services, activate a protocol and create a user with the appropriate capabilities. In detail:
 
 In _Site administration > Advanced features_, make sure ”Enable web services” is clicked.
+
+![Site administration > Reports](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/advanced_features_site_administration_page.png)
