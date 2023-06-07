@@ -1,0 +1,22 @@
+## Installation of the Moodle report_datawarehouse plugin
+
+Install by putting the contents of https://github.com/lucaboesch/moodle-report_datawarehouse to
+
+    {your/moodle/dirroot}/report/datawarehouse
+
+Afterwards, log in to your Moodle site as an admin and go to _Site administration >
+Notifications_ to complete the installation.
+
+Alternatively, you can run
+
+    $ php admin/cli/upgrade.php
+
+to complete the installation from the command line.
+
+After successful installation under _Site administration > Reports_ there is an entry "Data warehouse exports".
+
+### Prepare the capabilities and web services
+
+If you want to allow a user to access the files the data warehouse report generates, activate web services, activate a protocol and create a user with the appropriate capabilities. In detail:
+
+In _Site administration > Advanced features_, make sure ”Enable web services” is clicked.
