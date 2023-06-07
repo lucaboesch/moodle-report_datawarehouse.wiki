@@ -15,7 +15,7 @@ to complete the installation from the command line.
 
 After successful installation under _Site administration > Reports_ there is an entry "Data warehouse exports".
 
-![Site administration > Reports](../../docs/images/reports_site_administration_page.png)
+![Site administration > Reports](https://github.com/lucaboesch/moodle-report_datawarehouse/tree/main/docs/images/reports_site_administration_page.png)
 
 ### Prepare the capabilities and web services
 
