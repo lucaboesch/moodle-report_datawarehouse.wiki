@@ -13,7 +13,7 @@ Alternatively, you can run
 
 to complete the installation from the command line.
 
-After successful installation under _Site administration > Reports_ there is an entry "Data warehouse exports".
+After successful installation under _Site administration > Reports_ there is an entry "Data warehouse reports".
 
 ![Site administration > Reports](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/reports_site_administration_page.png)
 
