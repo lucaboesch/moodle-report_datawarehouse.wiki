@@ -32,3 +32,7 @@ Under _Site administration > Server > Web services > Manage protocols_, enable �
 Under _Site administration > Server > Web services > External services_, there is a ”Report data warehouse functionalities” available. Click on "Edit".
 
 ![Site administration > Server > Web services > External services](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/external_services_site_administration_page.png)
+
+Under _Site administration > Server > Web services > External services > Report data warehouse functionalities_, after clicking "Show more", enable "Can download files", in order that it's possible to access files with the web service.
+
+![Site administration > Server > Web services > External services > Report data warehouse functoins](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_data_warehouse_functions_site_administration_page.png)
