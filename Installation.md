@@ -35,4 +35,10 @@ Under _Site administration > Server > Web services > External services_, there i
 
 Under _Site administration > Server > Web services > External services > Report data warehouse functionalities_, after clicking "Show more", enable "Can download files", in order that it's possible to access files with the web service.
 
-![Site administration > Server > Web services > External services > Report data warehouse functoins](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_data_warehouse_functions_site_administration_page.png)
+![Site administration > Server > Web services > External services > Report data warehouse functions](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_data_warehouse_functions_site_administration_page.png)
+
+If no modification is made, only managers and administrators are able to access the data warehouse report site on the URL report/datawarehouse of the Moodle installation. To grant other users access, it's best to create a custom role and equip that role with the required capabilities, and then assign this role to users.
+
+To create such role, go to _Site administration > Permissions > Define roles_ data warehouse functionalities_
+
+![Site administration > Permissions > Define roles](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/define_roles_site_administration_page.pngg)
