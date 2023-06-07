@@ -15,6 +15,8 @@ to complete the installation from the command line.
 
 After successful installation under _Site administration > Reports_ there is an entry "Data warehouse exports".
 
+![Site administration > Reports](../../docs/images/reports_site_administration_page.png)
+
 ### Prepare the capabilities and web services
 
 If you want to allow a user to access the files the data warehouse report generates, activate web services, activate a protocol and create a user with the appropriate capabilities. In detail:
