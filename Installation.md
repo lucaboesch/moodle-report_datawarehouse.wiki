@@ -24,3 +24,7 @@ If you want to allow a user to access the files the data warehouse report genera
 In _Site administration > Advanced features_, make sure ”Enable web services” is clicked.
 
 ![Site administration > Reports](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/advanced_features_site_administration_page.png)
+
+Under _Site administration > Server > Manage protocols_, enable ”REST protocol”.
+
+![Site administration > Reports](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/manage_protocols_site_administration_page.png)
