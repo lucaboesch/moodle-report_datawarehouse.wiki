@@ -45,7 +45,7 @@ To create such role, go to _Site administration > Permissions > Define roles_ an
 
 ![Site administration > Permissions > Define roles](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/define_roles_site_administration_page.png)
 
-For "Short name", choose something like "reportdatawarehouseuser", for "Custom full name", take "User of "Data warehouse reports". Set "Context types where this role may be assigned" to "System" and allow the capability "report/datawarehouse:view" and click "Create this role".
+For "Short name", choose something like "reportdatawarehouseuser", for "Custom full name", take "User of "Data warehouse reports". Set "Context types where this role may be assigned" to "System" and allow the capability "report/datawarehouse:view" as well as the capability  "report/datawarehouse:viewfiles" and click "Create this role".
 
 ![Site administration > Permissions > Define roles > Adding a new role](https://github.com/lucaboesch/moodle-report_datawarehouse/blob/main/docs/images/adding_reportdatawarehouseuser_role_site_administration_page.png)
 
@@ -67,4 +67,6 @@ To grant this user the capabilities, go to _Site administration > Permissions > 
 In the following screen, choose the user in the right hand side select window and using the "<code>◀ Add</code>" button, move it over to the left hand side.
 
 ![Site administration > Permissions > Assign role 'User of "Data warehouse reports"' in System](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/assign_role_dwhwebservice_permissions_site_administration_page.png)
- 
+
+
+#### Web service token lookup
