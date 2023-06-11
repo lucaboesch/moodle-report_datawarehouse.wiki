@@ -70,3 +70,12 @@ In the following screen, choose the user in the right hand side select window an
 
 
 #### Web service token lookup
+
+In the _User menu > Preferences_, click on "Security key".
+
+![User menu > Preferences](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/user_preferences_security_keys.png)
+
+
+The security key to use is the one in the line with the "Service" "Report data warehouse functionalities".
+
+![User menu > Preferences](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/user_preferences_report_datawarehouse_security_key.png)
