@@ -41,14 +41,18 @@ Under _Site administration > Server > Web services > External services > Report 
 
 If no modification is made, only managers and administrators are able to access the data warehouse report site on the URL report/datawarehouse of the Moodle installation. To grant other users access, it's best to create a custom role and equip that role with the required capabilities, and then assign this role to users.
 
-To create such role, go to _Site administration > Permissions > Define roles_ data warehouse functionalities_ and click "Add a new role", and then for "Use role or archetype", choose "No role" and click "Continue".
+To create such role, go to _Site administration > Permissions > Define roles_ and click "Add a new role", and then for "Use role or archetype", choose "No role" and click "Continue".
 
 ![Site administration > Permissions > Define roles](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/define_roles_site_administration_page.png)
-
 
 For "Short name", choose something like "reportdatawarehouseuser", for "Custom full name", take "User of "Data warehouse reports". Set "Context types where this role may be assigned" to "System" and allow the capability "report/datawarehouse:view" and click "Create this role".
 
 ![Site administration > Permissions > Define roles > Adding a new role](https://github.com/lucaboesch/moodle-report_datawarehouse/blob/main/docs/images/adding_reportdatawarehouseuser_role_site_administration_page.png)
+
+Similarly to the above step, go to _Site administration > Permissions > Define roles >
+Authenticated user > Edit_ and grant the role "Authenticated User" the capability "moodle/webservice:createtoken".
+
+![Site administration > Permissions > Define roles > Manage role](https://github.com/lucaboesch/moodle-report_datawarehouse/blob/main/docs/images/manage_roles_createtoken_site_administration_page.png)
 
 Now, go to _Site administration > Users > Accounts_ and click "Add a new user" and create a user you want to grant rights to access and list files in the report_datawarehouse data area.
 
