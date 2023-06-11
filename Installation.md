@@ -53,3 +53,9 @@ For "Short name", choose something like "reportdatawarehouseuser", for "Custom f
 Now, go to _Site administration > Users > Accounts_ and click "Add a new user" and create a user you want to grant rights to access and list files in the report_datawarehouse data area.
 
 ![Site administration > Users > Accounts > Add a new user](https://github.com/lucaboesch/moodle-report_datawarehouse/blob/main/docs/images/adding_reportdatawarehouseuser_account_site_administration_page.png)
+
+and then assign this role to users.
+
+To grant this user the capabilities, go to _Site administration > Permissions > Assign system roles_ and click "User of "Data warehouse reports"".
+
+![Site administration > Permissions > Assign system roles](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/assign_roles_in_system_permissions_site_administration_page.png)
