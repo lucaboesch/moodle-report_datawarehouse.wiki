@@ -60,7 +60,7 @@ To grant this user the capabilities, go to _Site administration > Permissions > 
 
 ![Site administration > Permissions > Assign system roles](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/assign_roles_in_system_permissions_site_administration_page.png)
 
-In the following screen, choose the user in the right hand side select window and using the "<code>◀ Add<code>" button, move it over to the left hand side.
+In the following screen, choose the user in the right hand side select window and using the "&#9664; Add" button, move it over to the left hand side.
 
 ![Site administration > Permissions > Assign role 'User of "Data warehouse reports"' in System](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/assign_role_dwhwebservice_permissions_site_administration_page.png)
  
