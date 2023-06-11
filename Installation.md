@@ -19,6 +19,8 @@ After successful installation under _Site administration > Reports_ there is an 
 
 ### Prepare the capabilities and web services
 
+#### Web service backend user and rights
+
 If you want to allow a user to access the files the data warehouse report generates, activate web services, activate a protocol and create a user with the appropriate capabilities. In detail:
 
 In _Site administration > Advanced features_, make sure ”Enable web services” is clicked.
@@ -47,3 +49,7 @@ To create such role, go to _Site administration > Permissions > Define roles_ da
 For "Short name", choose something like "reportdatawarehouseuser", for "Custom full name", take "User of "Data warehouse reports". Set "Context types where this role may be assigned" to "System" and allow the capability "report/datawarehouse:view" and click "Create this role".
 
 ![Site administration > Permissions > Define roles > Adding a new role](https://github.com/lucaboesch/moodle-report_datawarehouse/blob/main/docs/images/adding_reportdatawarehouseuser_role_site_administration_page.png)
+
+Now, go to _Site administration > Users > Accounts_ and click "Add a new user" and create a user you want to grant rights to access and list files in the report_datawarehouse data area.
+
+![Site administration > Users > Accounts > Add a new user](https://github.com/lucaboesch/moodle-report_datawarehouse/blob/main/docs/images/adding_reportdatawarehouseuser_account_site_administration_page.png)
