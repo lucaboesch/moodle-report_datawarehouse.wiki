@@ -15,3 +15,9 @@ Click the "Create Autonomous Database" button (don't be confused if, even though
 In the following page, choose a "Display name" as well as a "Database name" and create credentials for the "ADMIN" user. Under "License", choose "License included", and add a "Contact email" address and leave all other settings untouched.
 
 ![Create Autonomous Database page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_create_new_autonomous_data_warehouse.png)
+
+Then, wait until the state changes from "PROVISIONING" to "AVAILABLE". You also will be notified by mail.
+
+After this, click the "Database actions" button.
+
+![Create Autonomous Database page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_create_new_autonomous_data_warehouse.png)
