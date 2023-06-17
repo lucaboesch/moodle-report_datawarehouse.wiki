@@ -1,0 +1,1 @@
+## Setup of the Data warehouse part using an Oracle Academy Cloud Program service
