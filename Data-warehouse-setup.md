@@ -35,4 +35,8 @@ Then, using the "Create user" button, create five other users, named "MONITORING
 Set "Graph" and "Web Access" to "On" and "Quota on tablespace DATA" to "UNLIMITED" and set credentials. 
 !["Create user" panel](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_create_user_monitoring.png)
 
+The ADMIN user and five additional users with their corresponding schemas are now available for use.
+
+One additional thing is missing for successful transfer of query result data: the object storage bucket.
+
 ### Pre-Authenticated Request URL enabled Object Storage Bucket
