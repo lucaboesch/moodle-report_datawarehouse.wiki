@@ -40,3 +40,7 @@ The ADMIN user and five additional users with their corresponding schemas are no
 One additional thing is missing for successful transfer of query result data: the object storage bucket.
 
 ### Pre-Authenticated Request URL enabled Object Storage Bucket
+
+Using the left hand side navigation "Storage" entry, go to "Buckets" under "Object Storage & Archive Storage".
+
+![Navigation to "Storage"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_buckets.png)
