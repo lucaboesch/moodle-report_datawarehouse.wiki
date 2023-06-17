@@ -1,6 +1,6 @@
 ## Installation of the Moodle report_datawarehouse plugin
 
-Install by putting the contents of https://github.com/lucaboesch/moodle-report_datawarehouse to
+Install the Moodle plugin by putting the contents of https://github.com/lucaboesch/moodle-report_datawarehouse to
 
     {your/moodle/dirroot}/report/datawarehouse
 
