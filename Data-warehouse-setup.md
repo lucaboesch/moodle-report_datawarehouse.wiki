@@ -25,3 +25,7 @@ After this, click the "Database actions" button and authenticate with the create
 Scroll down to the "Administration" section, then click the "DATABASE USERS" tile.
 
 ![Database actions "Database users" tile](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_database_users_tile.png)
+
+Then, using the "Create user" button, create five other users, named "MANAGING", "STAGING", "CLEANSING", "CORE" and "MART" which will then simultaneously also create eponymous schemas.
+
+![ADMIN database user's "Create user" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_create_users_button.png)
