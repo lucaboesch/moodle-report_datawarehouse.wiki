@@ -13,8 +13,8 @@ Here, you find all documentation regarding the project
 1. [Queries for the Moodle side](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Queries)  
 	Queries available to be run in the Moodle part of the system
 
-1. [Queries for the Data Warehouse side](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/DWH-Queries)
+1. [Queries for the Data Warehouse side](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/DWH-Queries)<br/>
 	Queries available to be run in the Data Warehouse part of the system
 
-1. [Documentation regarding the Moodle Database and Moodle functionalities](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Documentation)
+1. [Documentation regarding the Moodle Database and Moodle functionalities](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Documentation)<br/>
 	Documentation about the inner mechanics of the Moodle LMS system
