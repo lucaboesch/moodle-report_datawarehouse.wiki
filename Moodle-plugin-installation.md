@@ -6,7 +6,7 @@ Install the Moodle plugin by putting the contents of https://github.com/lucaboes
 
 .
 
-(The following can be omitted: tests/ (if you're not going to test it with Behat), docs/
+(The following can be omitted, if desired: tests/, docs/)
 
 Afterwards, log in to your Moodle site as an admin and go to _Site administration >
 Notifications_ to complete the installation.
