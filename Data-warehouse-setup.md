@@ -45,7 +45,7 @@ Using the left hand side navigation "Storage" entry, go to "Buckets" under "Obje
 
 ![Navigation to "Storage"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_buckets.png)
 
-Click the "Create bucket" button.
+Click the "Create Bucket" button.
 
 ![Oracle cloud "Create bucket"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_create_bucket_button.png)
 
