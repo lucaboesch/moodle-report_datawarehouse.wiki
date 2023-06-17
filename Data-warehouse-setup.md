@@ -44,3 +44,7 @@ One additional thing is missing for successful transfer of query result data: th
 Using the left hand side navigation "Storage" entry, go to "Buckets" under "Object Storage & Archive Storage".
 
 ![Navigation to "Storage"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_buckets.png)
+
+Click the "Create bucket" button.
+
+![Oracle cloud "Create bucket"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_create_bucket_button.png)
