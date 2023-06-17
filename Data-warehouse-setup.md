@@ -20,4 +20,4 @@ Then, wait until the state changes from "PROVISIONING" to "AVAILABLE". You also 
 
 After this, click the "Database actions" button.
 
-![Create Autonomous Database page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_create_new_autonomous_data_warehouse.png)
+![Create Autonomous Database page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_database_actions.png)
