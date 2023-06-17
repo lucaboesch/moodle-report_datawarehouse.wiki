@@ -4,6 +4,8 @@ Given that you are in possession of a Oracle cloud account–in this example her
 
 ![Oracle account login](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_login.png)
 
+### Autonomous Data Warehouse
+
 Using the left hand side navigation "Databases" entry, go to "Autonomous Data Warehouse".
 
 ![Navigation to "Autonomous Data Warehouse"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_navigate_autonomous_data_warehouse.png)
@@ -32,3 +34,5 @@ Then, using the "Create user" button, create five other users, named "MONITORING
 
 Set "Graph" and "Web Access" to "On" and "Quota on tablespace DATA" to "UNLIMITED" and set credentials. 
 !["Create user" panel](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_create_user_monitoring.png)
+
+### Pre-Authenticated Request URL enabled Object Storage Bucket
