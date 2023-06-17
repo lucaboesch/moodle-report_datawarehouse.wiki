@@ -7,3 +7,7 @@ Given that you are in possession of a Oracle cloud account–in this example her
 Using the left hand side navigation "Databases" entry, go to "Autonomous Data Warehouse".
 
 ![Navigation to "Autonomous Data Warehouse"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_navigate_autonomous_data_warehouse.png)
+
+Click the "Create Autonomous Database" button (don't be confused if, even though you've chosen the 'Autonomous Data Warehouse' button, the title reads 'Autonomous Database.' The two terms seem to be often used interchangeably).
+
+!["Create Autonomous Database" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_create_autonomous_data_warehouse.png)
