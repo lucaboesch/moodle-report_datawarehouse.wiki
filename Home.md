@@ -1,3 +1,20 @@
 Here, you find all documentation regarding the project
 
 ### How to design an extensible data warehouse – Set a foundation to transfer custom log data out of a LMS to a data warehouse in order to empower researcher to perform learning analysis
+
+1. [Wiki Home](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki)
+
+1. [Moodle plugin installation](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-plugin-installation)  
+	Installation instructions for the Moodle plugin
+
+1. [Data warehouse setup](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Data-warehouse-setup)  
+	Setup instructions for the data warehouse
+
+1. [Queries for the Moodle side](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Queries)  
+	Queries available to be run in the Moodle part of the system
+
+1. [Queries for the Data Warehouse side](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/DWH-Queries)
+	Queries available to be run in the Data Warehouse part of the system
+
+1. [Documentation regarding the Moodle Database and Moodle functionalities](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Documentation)
+	Documentation about the inner mechanics of the Moodle LMS system
