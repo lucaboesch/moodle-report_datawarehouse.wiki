@@ -48,3 +48,5 @@ Using the left hand side navigation "Storage" entry, go to "Buckets" under "Obje
 Click the "Create bucket" button.
 
 ![Oracle cloud "Create bucket"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_create_bucket_button.png)
+
+Confirm the creation of the bucket, which will be named bucket-yyyymmdd-hhss (e.g. bucket-20230617-2232) containing the parameters of the current time, without making any changes to the overlay presented.
