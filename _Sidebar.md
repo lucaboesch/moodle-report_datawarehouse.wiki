@@ -5,6 +5,9 @@ Documentation:
 1. [Moodle plugin installation](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-plugin-installation)  
 	Installation instructions for the Moodle plugin
 
+1. [Data warehouse setup](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Data-warehouse-setup)  
+	Setup instructions for the data warehouse
+
 1. [Queries for the Moodle side](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Queries)  
 	Queries available to be run in the Moodle part of the system
 
