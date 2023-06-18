@@ -12,6 +12,8 @@ To add a new query, click the "Add new query" button. In the subsequent screen, 
 
 The query has a minimum requirement that it must contain a field "sourcesystem" and a field "userinfodata".
 
+Templates for additonal queries can be found in the [docs/queries/](../blob/main/docs/queries/) folder of this repository.
+
 ## Backends
 
 To add a new backend, click the "Add new backend" button. In the subsequent screen, in "URL" copy-paste the Object Storage Bucket Pre-Authenticated Request URL, and leave "Username" and "Password" empty. Give the backend a name and, if desired, a description and click the "Save changes" button.
