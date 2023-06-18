@@ -12,5 +12,7 @@ To enter the frontend to access the worksheet to insert the query to run to crea
 As user STAGING, open the SQL Database Actions frontend.
 ![Navigation to "SQL"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_sql_tile.png)
 
-Run the content of the SQL script [create_cleansing_area_tables.sql](../blob/main/docs/queries/create_cleansing_area_tables.sql).
+Run the content of the SQL script [create_staging_area_tables.sql](../blob/main/docs/queries/create_staging_area_tables.sql).
+
+As user CLEANSING, open the SQL Database Actions frontend and run the content of the SQL script [create_cleansing_area_tables.sql](../blob/main/docs/queries/create_cleansing_area_tables.sql).
 
