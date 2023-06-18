@@ -16,3 +16,5 @@ Run the content of the SQL script [create_staging_area_tables.sql](../blob/main/
 
 As user CLEANSING, open the SQL Database Actions frontend and run the content of the SQL script [create_cleansing_area_tables.sql](../blob/main/docs/queries/create_cleansing_area_tables.sql).
 
+As user CORE, open the SQL Database Actions frontend and run the content of the SQL script [create_core_area_tables.sql](../blob/main/docs/queries/create_core_area_tables.sql).
+
