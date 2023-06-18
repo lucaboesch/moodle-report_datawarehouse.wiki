@@ -22,3 +22,6 @@ As user MART, open the SQL Database Actions frontend and run the content of the 
 
 As user MONITORING, open the SQL Database Actions frontend and run the content of the SQL script [create_monitoring_area_tables.sql](../blob/main/docs/queries/create_monitoring_area_tables.sql).
 
+### Prepare the Data Warehouse procedures for transferring data from one area to the next one.
+
+As user STAGING, open the SQL Database Actions frontend and run the content of the PLSQL script [load_quiz_file_to_stag.plsql](../blob/main/docs/queries/load_quiz_file_to_stag.plsql) making sure a value for the l_CREDENTIAL_NAME has been filled in in line 9 beforehand.
