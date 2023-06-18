@@ -18,3 +18,7 @@ As user CLEANSING, open the SQL Database Actions frontend and run the content of
 
 As user CORE, open the SQL Database Actions frontend and run the content of the SQL script [create_core_area_tables.sql](../blob/main/docs/queries/create_core_area_tables.sql).
 
+As user MART, open the SQL Database Actions frontend and run the content of the SQL script [create_mart_area_tables.sql](../blob/main/docs/queries/create_mart_area_tables.sql).
+
+As user MONITORING, open the SQL Database Actions frontend and run the content of the SQL script [create_monitoring_area_tables.sql](../blob/main/docs/queries/create_monitoring_area_tables.sql).
+
