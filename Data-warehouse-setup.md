@@ -55,3 +55,7 @@ Then, to allow the desired data exchange, there is the need to activate Pre-Auth
 
 ![Oracle Object Storage Bucket "Pre-Authenticated Requests" link](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_pre-authenticated-link.png)
 
+And then click the "Create Pre-Authenticated Request" button.
+
+![Oracle Object Storage Bucket "Create Pre-Authenticated Requests" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_pre-authenticated-button.png)
+
