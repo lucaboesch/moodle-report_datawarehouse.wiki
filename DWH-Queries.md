@@ -2,14 +2,6 @@
 
 ### Prepare the Data Warehouse areas to receive data from the Moodle Datawarehouse report
 
-There should be no reason those steps would not work using the Oracle Cloud frontend.
-Nonetheless, the Oracle SQLDeveloper standalone application might be more suited to perform the following steps. 
-
-To connect the application to the Oracle Cloud instance, a connection is necessary, which is done through a wallet.
-In order to download that wallet, click the "Database connection" button on the Oracle Cloud Autonomous Data Warehouse.
-
-![Oracle Cloud Autonomous Data Warehouse "Database connection" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_database_connection.png)
-
 If set up according to the documentation so far, a data warehouse with five schemas, "MONITORING", "STAGING", "CLEANSING", "CORE" and "MART" does exist.
 
 In those schemas, in order to receive the data from the runs of the Moodle queries for the quiz and assignment activity, the according database tables have to be set up beforehand. This section of the documentation deals with those preliminary proceedings.
@@ -32,6 +24,19 @@ As user MART, open the SQL Database Actions frontend and run the content of the 
 As user MONITORING, open the SQL Database Actions frontend and run the content of the SQL script [create_monitoring_area_tables.sql](../blob/main/docs/queries/create_monitoring_area_tables.sql).
 
 ### Prepare the Data Warehouse procedures for transferring data from one area to the next one.
+
+There should be no reason those steps would not work using the Oracle Cloud frontend.
+Nonetheless, the Oracle SQLDeveloper standalone application might be more suited to perform the following steps. 
+
+To connect the application to the Oracle Cloud instance, a connection is necessary, which is done through a wallet.
+In order to download that wallet, click the "Database connection" button on the Oracle Cloud Autonomous Data Warehouse.
+
+![Oracle Cloud Autonomous Data Warehouse "Database connection" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_database_connection.png)
+
+Download the wallet whilst giving it a password.
+
+![Oracle Cloud Autonomous Data Warehouse Database connection "Download wallet"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_download_wallet.png)
+
 
 As user STAGING, open the SQL Database Actions frontend and run the content of the PLSQL script [load_quiz_file_to_stag.plsql](../blob/main/docs/queries/load_quiz_file_to_stag.plsql) making sure a value for the l_CREDENTIAL_NAME has been filled in in line 9 beforehand. Then, run the content of the SQL script [grant_to_load_quiz_file_to_stag.sql](../blob/main/docs/queries/grant_to_load_quiz_file_to_stag.sql) in order that it can later be run from a central procedure.
 
