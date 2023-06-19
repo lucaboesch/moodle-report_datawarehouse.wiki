@@ -24,4 +24,7 @@ As user MONITORING, open the SQL Database Actions frontend and run the content o
 
 ### Prepare the Data Warehouse procedures for transferring data from one area to the next one.
 
-As user STAGING, open the SQL Database Actions frontend and run the content of the PLSQL script [load_quiz_file_to_stag.plsql](../blob/main/docs/queries/load_quiz_file_to_stag.plsql) making sure a value for the l_CREDENTIAL_NAME has been filled in in line 9 beforehand. Then, run the content of the SQL script [grant_to_load_quiz_file_to_stag.sql](../blob/main/docs/queries/grant_to_load_quiz_file_to_stag.sql) in order that it can late be run from a central procedure.
+As user STAGING, open the SQL Database Actions frontend and run the content of the PLSQL script [load_quiz_file_to_stag.plsql](../blob/main/docs/queries/load_quiz_file_to_stag.plsql) making sure a value for the l_CREDENTIAL_NAME has been filled in in line 9 beforehand. Then, run the content of the SQL script [grant_to_load_quiz_file_to_stag.sql](../blob/main/docs/queries/grant_to_load_quiz_file_to_stag.sql) in order that it can later be run from a central procedure.
+
+
+As user CLEANSING, open the SQL Database Actions frontend and run the content of the PLSQL script [transfer_quiz_stag_to_clean.plsql](../blob/main/docs/queries/transfer_quiz_stag_to_clean.plsql). Then, run the content of the SQL script [grant_to_transfer_quiz_stag_to_clean.sql](../blob/main/docs/queries/grant_to_transfer_quiz_stag_to_clean.sql) in order that it can later be run from a central procedure.
