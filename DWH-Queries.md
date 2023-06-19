@@ -2,6 +2,14 @@
 
 ### Prepare the Data Warehouse areas to receive data from the Moodle Datawarehouse report
 
+There should be no reason those steps would not work using the Oracle Cloud frontend.
+Nonetheless, the Oracle SQLDeveloper standalone application might be more suited to perform the following steps. 
+
+To connect the application to the Oracle Cloud instance, a connection is necessary, which is done through a wallet.
+In order to download that wallet, click the "Database connection" button on the Oracle Cloud Autonomous Data Warehouse.
+
+![Oracle Cloud Autonomous Data Warehouse "Database connection" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_database_connection.png)
+
 If set up according to the documentation so far, a data warehouse with five schemas, "MONITORING", "STAGING", "CLEANSING", "CORE" and "MART" does exist.
 
 In those schemas, in order to receive the data from the runs of the Moodle queries for the quiz and assignment activity, the according database tables have to be set up beforehand. This section of the documentation deals with those preliminary proceedings.
