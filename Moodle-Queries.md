@@ -19,3 +19,15 @@ Templates for additonal queries can be found in the [docs/queries/](../blob/main
 To add a new backend, click the "Add new backend" button. In the subsequent screen, in "URL" copy-paste the Object Storage Bucket Pre-Authenticated Request URL, and leave "Username" and "Password" empty. Give the backend a name and, if desired, a description and click the "Save changes" button.
 
 ![Moodle Data Warehouse Report backend page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_new_backend.png)
+
+## Runs
+
+Finally, the runs combine the query to be performed with the backends to send the results to.
+
+To trigger a run, click on "Add new run" and fill in the form in the following page and save.
+
+![Moodle Data Warehouse Report "Add new run" page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_new_run.png)
+
+Once the run is saved it can be kicked off by clicking "Run now".
+
+![Moodle Data Warehouse Report "Run now" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_run_now.png)
