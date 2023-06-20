@@ -51,6 +51,8 @@ Click the "Create Bucket" button.
 
 Confirm the creation of the bucket, which will be named bucket-yyyymmdd-hhss (e.g. bucket-20230617-2232) containing the parameters of the current time, without making any changes to the overlay presented.
 
+Make sure in the properties of the bucket, activate "Emit Object Events".
+
 Then, to allow the desired data exchange, there is the need to activate Pre-Authenticated Requests. So, do click the according navigation link.
 
 ![Oracle Object Storage Bucket "Pre-Authenticated Requests" link](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_pre-authenticated-link.png)
