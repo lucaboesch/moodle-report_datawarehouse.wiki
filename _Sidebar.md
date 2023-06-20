@@ -17,5 +17,5 @@ Documentation:
 1. [Documentation regarding the Moodle Database and Moodle functionalities](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/Moodle-Documentation)
 	Documentation about the inner mechanics of the Moodle LMS system
 
-1. [Structure of tables in the Data Warehouse](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/DWH-Queries)
+1. [Structure of tables in the Data Warehouse](https://github.com/lucaboesch/moodle-report_datawarehouse/wiki/DWH-Tables)
 	Documentation about the modeling of the tables inside the Data Warehouse
