@@ -1,0 +1,1 @@
+## Documentation about the modeling of the tables inside the Data Warehouse
