@@ -53,7 +53,7 @@ As user CORE, open the SQL Database Actions frontend and run the content of the 
 
 As user MART, open the SQL Database Actions frontend and run the content of the PLSQL script [transfer_quiz_core_to_mart.plsql](../blob/main/docs/queries/transfer_quiz_core_to_mart.plsql). Then, run the content of the SQL script [grant_to_transfer_quiz_stag_to_clean.sql](../blob/main/docs/queries/grant_to_transfer_quiz_core_to_mart.sql) in order that it can later be run from a central procedure.
 
-Finally, as user MONITORING, run the content of the PLSQL script [function_lookup_loadid.plsql](../blob/main/docs/queries/function_lookup_loadid.plsql) to create the lookup_loadid function and run the content of the PLSQL script [load_quiz_file.plsql](../blob/main/docs/queries/load_quiz_file.plsql) providing as parameters the first part and the second part of the Object Storage Bucket file to create the load_quiz_file procedure which steers and overviews the complete data load.
+Finally, as user MONITORING, run the content of the PLSQL script [function_lookup_loadid.plsql](../blob/main/docs/queries/function_lookup_loadid.plsql) to create the lookup_loadid function and run the content of the PLSQL script [load_quiz_file.plsql](../blob/main/docs/queries/load_quiz_file.plsql) resulting in the LOAD_QUIZ_FILE procedure providing as parameters the first part and the second part of the Object Storage Bucket file to create the load_quiz_file procedure which steers and overviews the complete data load.
 
 ![SQLDeveloper run LOAD_QUIZ_FILE](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/sqldeveloper_run_load_quiz_file.png)
 
