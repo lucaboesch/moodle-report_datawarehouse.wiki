@@ -45,7 +45,7 @@ Make a connection for each one of the users "MONITORING", "STAGING", "CLEANSING"
 
 First, as user ADMIN, grant the user STAGING some rights by running the following SQL commands: [grant_needed_rights_to_staging.sql](../blob/main/docs/queries/grant_needed_rights_to_staging.sql).
 
-As user STAGING, open the SQL Database Actions frontend and run the content of the PLSQL script [load_quiz_file_to_stag.plsql](../blob/main/docs/queries/load_quiz_file_to_stag.plsql) making sure a value for the l_CREDENTIAL_NAME has been filled in in line 9 beforehand. Then, run the content of the SQL script [grant_to_load_quiz_file_to_stag.sql](../blob/main/docs/queries/grant_to_load_quiz_file_to_stag.sql) in order that it can later be run from a central procedure.
+As user STAGING, open the SQL Database Actions frontend and run the content of the PLSQL script [load_quiz_file_to_stag.plsql](../blob/main/docs/queries/load_quiz_file_to_stag.plsql) making sure a value for the l_CREDENTIAL_NAME (your tenancy name e.g. lucaboesch) has been filled in in line 24 beforehand. Then, run the content of the SQL script [grant_to_load_quiz_file_to_stag.sql](../blob/main/docs/queries/grant_to_load_quiz_file_to_stag.sql) in order that it can later be run from a central procedure.
 
 As user CLEANSING, open the SQL Database Actions frontend and run the content of the PLSQL script [transfer_quiz_stag_to_clean.plsql](../blob/main/docs/queries/transfer_quiz_stag_to_clean.plsql). Then, run the content of the SQL script [grant_to_transfer_quiz_stag_to_clean.sql](../blob/main/docs/queries/grant_to_transfer_quiz_stag_to_clean.sql) in order that it can later be run from a central procedure.
 
