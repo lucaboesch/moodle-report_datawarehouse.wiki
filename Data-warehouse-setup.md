@@ -68,3 +68,6 @@ In the overlay, leave the settings as is, and set "Access Type" to "Permit objec
 The resulting Pre-Authenticated Request URL is shown, and has to be copied.
 
 ![Oracle Object Storage Bucket Pre-Authenticated Request URL](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_pre-authenticated_request_url.png)
+
+For later read access by the provided scripts, an Object Store Auth Token has to be created, as explained 
+in https://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/adwc/OBE_Loading%20Your%20Data/loading_your_data.html.
