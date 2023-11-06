@@ -70,4 +70,6 @@ The resulting Pre-Authenticated Request URL is shown, and has to be copied.
 ![Oracle Object Storage Bucket Pre-Authenticated Request URL](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_pre-authenticated_request_url.png)
 
 For later read access by the provided scripts, an Object Store Auth Token has to be created, as explained 
-in https://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/adwc/OBE_Loading%20Your%20Data/loading_your_data.html.
+in https://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/adwc/OBE_Loading%20Your%20Data/loading_your_data.html although the menu entry is on a different place than explained in that document.
+
+![Oracle Object Store Auth Token](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_bucket_auth_token.png)
