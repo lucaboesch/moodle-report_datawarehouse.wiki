@@ -76,11 +76,13 @@ in https://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/adwc/OBE_Loa
 
 As Database user ADMIN, then run the following procedure.
 
-`begin
+```
+begin
   DBMS_CLOUD.create_credential (
     credential_name => 'OBJ_STORE_CRED',
     username => '<your username>',
     password => '<your Auth Token>'
   ) ;
 end;
-/`
+/
+```
