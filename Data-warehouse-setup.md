@@ -73,3 +73,14 @@ For later read access by the provided scripts, an Object Store Auth Token has to
 in https://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/adwc/OBE_Loading%20Your%20Data/loading_your_data.html although the menu entry is on a different place than explained in that document.
 
 ![Oracle Object Store Auth Token](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_bucket_auth_token.png)
+
+As Database user ADMIN, then run the following procedure.
+
+`begin`
+  `DBMS_CLOUD.create_credential (`
+    `credential_name => 'OBJ_STORE_CRED',`
+    `username => '<your username>',`
+    `password => '<your Auth Token>'`
+  `) ;`
+`end;`
+`/`
