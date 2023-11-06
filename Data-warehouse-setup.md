@@ -78,11 +78,18 @@ As Database user ADMIN, then run the following procedure.
 
 ```
 begin
+
   DBMS_CLOUD.create_credential (
+
     credential_name => 'OBJ_STORE_CRED',
+
     username => '<your username>',
+
     password => '<your Auth Token>'
+
   ) ;
+
 end;
+
 /
 ```
