@@ -74,7 +74,7 @@ in https://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/adwc/OBE_Loa
 
 ![Oracle Object Store Auth Token](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_bucket_auth_token.png)
 
-As Database user ADMIN, then run the following procedure.
+As Database user STAGING, then run the following procedure.
 
 ```
 begin
