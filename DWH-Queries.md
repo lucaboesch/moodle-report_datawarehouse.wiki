@@ -66,7 +66,7 @@ Finally, as user MONITORING, run the content of the PLSQL script [function_looku
 
 ### Process data received to the Object Storage Bucket to be imported into the Data Warehouse
 
-In SQLDeveloper, as UMONITORING, run the content of the PLSQL script [load_quiz_file.plsql](../blob/main/docs/queries/load_quiz_file.plsql) resulting in the LOAD_QUIZ_FILE procedure providing as parameters the first part and the second part of the Object Storage Bucket file to create the load_quiz_file procedure which steers and overviews the complete data load.
+In SQLDeveloper, as user MONITORING, run the content of the PLSQL script [load_quiz_file.plsql](../blob/main/docs/queries/load_quiz_file.plsql) resulting in the LOAD_QUIZ_FILE procedure providing as parameters the first part and the second part of the Object Storage Bucket file to create the load_quiz_file procedure which steers and overviews the complete data load.
 
 ![SQLDeveloper run LOAD_QUIZ_FILE](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/sqldeveloper_run_load_quiz_file.png)
 
