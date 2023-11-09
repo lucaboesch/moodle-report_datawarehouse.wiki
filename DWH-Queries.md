@@ -43,8 +43,11 @@ Then, on SQLDeveloper, create a new database connection and give it a name, prov
 
 ![SQLDeveloper connect Cloud Wallet](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/sqldeveloper_connect_cloud_wallet.png)
 
-Make a connection for each one of the users "MONITORING", "STAGING", "CLEANSING", "CORE" and "MART" as well.
+Make a connection for each one of the users "MONITORING", "STAGING", "CLEANSING", "CORE" and "MART" as well in order to be able to user SQLDeveloper also on behalf of those users.
 
+As user ADMIN, then, run [create_all_procedures.sql](../blob/main/docs/queries/create_all_procedures.sql)
+
+<!--- 
 First, as user ADMIN, grant the user STAGING some rights by running the following SQL commands: [grant_admin_needed_rights_to_staging.sql](../blob/main/docs/queries/grant_admin_needed_rights_to_staging.sql).
 Then, as user MONITORING, grant the user STAGING, CLEANSING, AND CORE some rights by running the following SQL commands: [grant_monitoring_needed_rights_to_others.sql](../blob/main/docs/queries/grant_monitoring_needed_rights_to_others.sql).
 
@@ -57,6 +60,13 @@ As user CORE, open the SQL Database Actions frontend and run the content of the 
 As user MART, open the SQL Database Actions frontend and run the content of the PLSQL script [transfer_quiz_core_to_mart.plsql](../blob/main/docs/queries/transfer_quiz_core_to_mart.plsql). Then, run the content of the SQL script [grant_to_transfer_quiz_stag_to_clean.sql](../blob/main/docs/queries/grant_to_transfer_quiz_core_to_mart.sql) in order that it can later be run from a central procedure.
 
 Finally, as user MONITORING, run the content of the PLSQL script [function_lookup_loadid.plsql](../blob/main/docs/queries/function_lookup_loadid.plsql) to create the lookup_loadid function and run the content of the PLSQL script [load_quiz_file.plsql](../blob/main/docs/queries/load_quiz_file.plsql) resulting in the LOAD_QUIZ_FILE procedure providing as parameters the first part and the second part of the Object Storage Bucket file to create the load_quiz_file procedure which steers and overviews the complete data load.
+
+![SQLDeveloper run LOAD_QUIZ_FILE](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/sqldeveloper_run_load_quiz_file.png)
+--->
+
+### Process data received to the Object Storage Bucket to be imported into the Data Warehouse
+
+In SQLDeveloper, as UMONITORING, run the content of the PLSQL script [load_quiz_file.plsql](../blob/main/docs/queries/load_quiz_file.plsql) resulting in the LOAD_QUIZ_FILE procedure providing as parameters the first part and the second part of the Object Storage Bucket file to create the load_quiz_file procedure which steers and overviews the complete data load.
 
 ![SQLDeveloper run LOAD_QUIZ_FILE](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/sqldeveloper_run_load_quiz_file.png)
 
