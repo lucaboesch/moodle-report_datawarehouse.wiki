@@ -6,7 +6,7 @@ If set up according to the documentation so far, a data warehouse with five sche
 
 In those schemas, in order to receive the data from the runs of the Moodle queries for the quiz and assignment activity, the according database tables have to be set up beforehand. This section of the documentation deals with those preliminary proceedings.
 
-To enter the frontend to access the worksheet to insert the query to run to create the tables, first access the database as user ADMIN and then change to the STAGING user and STAGING schema with the "Open in new tab" option in a user tile.
+<!-- To enter the frontend to access the worksheet to insert the query to run to create the tables, first access the database as user ADMIN and then change to the STAGING user and STAGING schema with the "Open in new tab" option in a user tile.
 
 ![Oracle Cloud Autonomous Data Warehouse user tiles "Open in new tab"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_change_user.png)
 
@@ -21,7 +21,7 @@ As user CORE, open the SQL Database Actions frontend and run the content of the 
 
 As user MART, open the SQL Database Actions frontend and run the content of the SQL script [create_mart_area_tables.sql](../blob/main/docs/queries/create_mart_area_tables.sql).
 
-As user MONITORING, open the SQL Database Actions frontend and run the content of the SQL script [create_monitoring_area_tables.sql](../blob/main/docs/queries/create_monitoring_area_tables.sql).
+As user MONITORING, open the SQL Database Actions frontend and run the content of the SQL script [create_monitoring_area_tables.sql](../blob/main/docs/queries/create_monitoring_area_tables.sql). -->
 
 ### Prepare the Data Warehouse procedures for transferring data from one area to the next one.
 
