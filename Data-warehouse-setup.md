@@ -24,7 +24,9 @@ After this, click the "Database actions" button and authenticate with the create
 
 ![Database actions page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_database_actions.png)
 
-Scroll down to the "Administration" section, then click the "DATABASE USERS" tile.
+Note that the following steps can also be done by running a query instead of performing manually by running the SQL script [create_users_and_schemas.sql](../blob/main/docs/queries/create_users_and_schemas.sql) (after having edited in the desired passwords). If you have created the users and schemas by script, continue the setup under the title [Pre-Authenticated Request URL enabled Object Storage Bucket](#pre-authenticated-request-url-enabled-object-storage-bucket).
+
+When creating the users manually, scroll down to the "Administration" section, then click the "DATABASE USERS" tile.
 
 ![Database actions "Database users" tile](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_autonomous_data_warehouse_database_users_tile.png)
 
