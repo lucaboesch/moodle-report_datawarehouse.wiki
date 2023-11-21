@@ -63,7 +63,7 @@ And then click the "Create Pre-Authenticated Request" button.
 
 ![Oracle Object Storage Bucket "Create Pre-Authenticated Requests" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_pre-authenticated-button.png)
 
-In the overlay, leave the settings as is, and set "Access Type" to "Permit objects write", and set "Expiration" to a date until data upload is required.
+In the overlay, leave the settings as is, and set "Access Type" to "Permit objects reads and writes", and set "Expiration" to a date until data upload is required.
 
 ![Oracle Object Storage Bucket "Create Pre-Authenticated Requests"](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/oracle_cloud_pre-authenticated-request.png)
 
