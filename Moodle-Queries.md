@@ -31,7 +31,7 @@ To trigger a run, click on "Add new run" and fill in the form in the following p
 The course module ID is the integer passed as parameter when calling an activity, e.g. a quiz.
 ![Moodle "Course module ID" explained](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_course_module_id.png)
 
-The course ID is the integer passed as parameter on the home site of the Moodle course you the quiz is in.
+The course ID is the integer passed as parameter on the home site of the Moodle course your activity (in this case, the quiz) is in.
 ![Moodle "Course ID" explained](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_course_id.png)
 
 Once the run is saved it can be kicked off by clicking "Run now".
