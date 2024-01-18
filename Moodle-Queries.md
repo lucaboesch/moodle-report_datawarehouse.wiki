@@ -28,6 +28,12 @@ To trigger a run, click on "Add new run" and fill in the form in the following p
 
 ![Moodle Data Warehouse Report "Add new run" page](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_new_run.png)
 
+The course module ID is the integer passed as parameter when calling an activity, e.g. a quiz.
+![Moodle "Course module ID" explained](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_course_module_id.png)
+
+The course ID is the integer passed as parameter on the home site of the Moodle course you the quiz is in.
+![Moodle "Course ID" explained](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_course_id.png)
+
 Once the run is saved it can be kicked off by clicking "Run now".
 
 ![Moodle Data Warehouse Report "Run now" button](https://raw.githubusercontent.com/lucaboesch/moodle-report_datawarehouse/main/docs/images/report_datawarehouse_run_now.png)
